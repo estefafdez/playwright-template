@@ -37,6 +37,6 @@
   },
   "dependencies": {
     "@testdino/playwright": "^2.12.1",
-    "playwright-qase-reporter": "^2.8.1"
+    "playwright-qase-reporter": "^2.11.0"
   }
 }
